@@ -48,8 +48,8 @@ Currently, two official plugins are available:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/portfolio.git
-cd portfolio
+git clone https://github.com/Angel16989/ultra-premium-portfolio.git
+cd ultra-premium-portfolio
 
 # Install dependencies
 npm install
@@ -146,10 +146,11 @@ This project is open source and available under the [MIT License](LICENSE).
 ## 🤝 **Contact**
 
 **Rasik Tiwari**
-- 📧 Email: [Your Email]
+- 📧 Email: rasiktwari80@gmail.com
 - 💼 LinkedIn: [Your LinkedIn]
 - 🌐 Website: [Your Domain]
 - 📱 Phone: [Your Phone]
+- 🐙 GitHub: [Angel16989](https://github.com/Angel16989)
 
 ---
 

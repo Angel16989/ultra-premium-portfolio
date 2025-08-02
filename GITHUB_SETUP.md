@@ -16,27 +16,14 @@ After creating the repository on GitHub, run these commands in your terminal:
 
 ```bash
 # Add the GitHub repository as remote origin
-git remote add origin https://github.com/YOUR_USERNAME/REPOSITORY_NAME.git
+git remote add origin https://github.com/Angel16989/ultra-premium-portfolio.git
 
 # Push your code to GitHub
 git branch -M main
 git push -u origin main
 ```
 
-**Replace:**
-- `YOUR_USERNAME` with your GitHub username
-- `REPOSITORY_NAME` with the repository name you chose
-
-## Step 3: Enable GitHub Pages (Optional)
-
-1. Go to your repository on GitHub
-2. Click **Settings** tab
-3. Scroll down to **Pages** section
-4. **Source:** Deploy from a branch
-5. **Branch:** Select `main` and `/dist` folder
-6. Click **Save**
-
-Your portfolio will be available at: `https://YOUR_USERNAME.github.io/REPOSITORY_NAME`
+Your portfolio will be available at: `https://Angel16989.github.io/ultra-premium-portfolio`
 
 ## Step 4: Custom Domain (Optional)
 
@@ -44,7 +31,7 @@ Your portfolio will be available at: `https://YOUR_USERNAME.github.io/REPOSITORY
 2. **Custom domain:** Enter your domain name
 3. Enable **Enforce HTTPS**
 4. Update your domain's DNS settings:
-   - Add a CNAME record pointing to `YOUR_USERNAME.github.io`
+   - Add a CNAME record pointing to `Angel16989.github.io`
 
 ## 📁 What's Being Uploaded:
 
